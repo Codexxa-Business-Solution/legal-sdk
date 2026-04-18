@@ -1,0 +1,34 @@
+{
+  "name": "legal-sdk",
+  "version": "1.0.0",
+  "description": "Secure legal consultation SDK - End-to-end encrypted video calls, attorney-client privilege, court-admissible recording, digital signatures for law firms",
+  "keywords": ["legal", "law", "attorney", "consultation", "privileged", "encryption", "court", "e-signature", "clio", "codexxa"],
+  "homepage": "https://codexxa.in/legal-sdk",
+  "bugs": {"url": "https://github.com/Codexxa-Business-Solution/legal-sdk/issues", "email": "contact@codexxa.in"},
+  "license": "MIT",
+  "author": {"name": "Codexxa Business Solutions Pvt Ltd", "email": "contact@codexxa.in", "url": "https://codexxa.in"},
+  "main": "src/legal/__init__.py",
+  "python_requires": ">=3.10",
+  "install_requires": [
+    "numpy>=1.26.0",
+    "pydantic>=2.5.0",
+    "websockets>=12.0",
+    "aiortc>=1.9.0",
+    "cryptography>=42.0.0",
+    "pyOpenSSL>=24.0.0"
+  ],
+  "extras_require": {
+    "signature": ["docusign-esign>=3.0.0"],
+    "clio": ["clio-api>=1.0.0"],
+    "secure-storage": ["aws-kms>=1.0.0"],
+    "all": ["docusign-esign>=3.0.0", "clio-api>=1.0.0", "aws-kms>=1.0.0"]
+  },
+  "repository": {"type": "git", "url": "https://github.com/Codexxa-Business-Solution/legal-sdk"},
+  "classifiers": [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Legal",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Office/Business :: Legal"
+  ]
+}
